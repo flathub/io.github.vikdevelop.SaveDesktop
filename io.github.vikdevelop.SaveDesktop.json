@@ -86,7 +86,7 @@
 		},
 		{
 		    "type": "patch",
-		    "path": "data/dconf-override.patch"
+		    "path": "dconf-override.patch"
 		}
 	    ]
 	},
