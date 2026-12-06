@@ -15,6 +15,7 @@
 	"--filesystem=~/.local/share",
 	"--filesystem=xdg-download",
 	"--filesystem=xdg-desktop",
+	"--filesystem=xdg-documents",
 	"--filesystem=~/.themes:create",
 	"--filesystem=~/.icons:create",
 	"--filesystem=~/.cinnamon:create",
