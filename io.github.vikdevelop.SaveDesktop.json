@@ -98,8 +98,8 @@
                 {
                    "type" : "git",
                     "url" : "https://github.com/vikdevelop/SaveDesktop",
-                    "tag" : "4.2-rc01",
-                    "commit": "34a5ac1f48ed9c64c07b81f59fb9b7577b9a23ac"
+                    "tag" : "4.2",
+                    "commit": "49b7f5a7d179afc643fab2f0e51f349e9ac34a45"
                 }
             ],
             "config-opts" : [
